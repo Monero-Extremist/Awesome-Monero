@@ -143,6 +143,7 @@ Curated list of links to useful resources for the Monero Cryptocurrency.
 - Guides
     - [4chan XMR Guide](https://moneroinfodump.neocities.org/) - Tutorial from the official Monero forum
     - [How To Buy Monero?](https://www.monero.how/how-to-buy-monero) - Tutorial from monero.how
+    - [Where to Buy Monero](https://xmrlist.com/buy-monero) - Exchanges with a live XMR market, no-KYC swaps and a log of delistings by country, updated daily
 
 ## Related Projects
 - Monero Projects
